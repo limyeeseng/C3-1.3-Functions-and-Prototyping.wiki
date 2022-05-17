@@ -17,4 +17,6 @@ This lab has three subsections, namely:
 
 3.1.3 Pushing the code to your GitHub repositories
 
+[1582180163_1functions_and_prototyping.docx](https://github.com/limyeeseng/C3-1.3-Functions-and-Prototyping/files/8707764/1582180163_1functions_and_prototyping.docx)
+
 
